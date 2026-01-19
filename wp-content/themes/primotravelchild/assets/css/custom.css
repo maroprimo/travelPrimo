@@ -1,0 +1,244 @@
+/* custom.css */
+/* vide */
+.main-nav {
+  display: flex;
+  justify-content: flex-end;
+}
+/*
+.navbar-nav {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+
+.navbar-nav a:hover {
+  color: #ff6600;
+}
+*/
+/* accordion */
+.horizontal-accordion {
+  border:1px solid #ddd;
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.horizontal-accordion .tab-titles {
+  display:flex;
+  background:#f2f2f2;
+  border-bottom:1px solid #ddd;
+}
+
+.horizontal-accordion .tab-title {
+  flex:1;
+  padding:12px;
+  text-align:center;
+  cursor:pointer;
+  font-weight:600;
+  border-right:1px solid #ddd;
+}
+
+.horizontal-accordion .tab-title:last-child {
+  border-right:none;
+}
+
+.horizontal-accordion .tab-title.active {
+  background:#fff;
+  color:#000;
+}
+
+.horizontal-accordion .tab-content {
+  display:none;
+  padding:20px;
+  background:#fff;
+}
+
+.horizontal-accordion .tab-content.active {
+  display:block;
+}
+
+.comment-list li .vcard img {
+    width: 80px;
+    border-radius: 50%;
+    margin-left: -5px;
+}
+.icontact{
+  margin-bottom:-200px;
+}
+
+.content-section{
+    margin-bottom: -100px;
+    margin-top: -150px;
+}
+
+/* Supprimer les puces */
+.navbar-nav,
+.navbar-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Desktop : hover */
+@media (min-width: 992px) {
+  .navbar .dropdown:hover > .dropdown-menu {
+    display: block;
+  }
+}
+
+/* Dropdown container */
+.dropdown-menu {
+  margin-top: 12px;
+  padding: 8px 0;
+  border-radius: 6px;
+  border: none;
+  background-color: #f15d30;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+  min-width: 220px;
+}
+
+/* Dropdown items */
+.dropdown-menu .nav-link,
+.dropdown-menu a {
+  display: block;
+  padding: 10px 22px;
+  font-size: 15px;
+  color: #474646;
+  position: relative;
+  transition: all 0.25s ease;
+}
+
+/* Séparation subtile */
+.dropdown-menu a:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  bottom: 0;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* Hover */
+.dropdown-menu a:hover {
+  background-color: #f15d30;
+  color: #5e5d5d;
+  padding-left: 26px;
+}
+
+/* Mobile: éviter hover bizarre */
+@media (max-width: 991px) {
+  .dropdown-menu {
+    box-shadow: none;
+    margin-top: 0;
+    border-radius: 0;
+  }
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: #f15d30 ;
+    font-weight: 500;
+}
+
+.slider-text h1 {
+    font-size: 40px;
+    color: #fff;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.heading-section .accroche {
+    font-size: 20px;
+}
+
+.sectionmargin {
+    margin-top: -150px;
+}
+
+.para {
+    font-family: "Poppins", Arial, sans-serif;
+    background: #fff;
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 400;
+    color: #999999;
+}
+
+.ftco-intro h2 {
+    color: #5f5f5f;
+    font-size: 24px;
+    font-weight: 700;
+text-transform: lowercase;
+}
+
+.heading-section h2 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.heading-section.heading-section-white h2 {
+    font-size: 24px;
+    color: #fff;
+}
+
+h3, .h3 {
+    font-size: 20px;
+}
+
+.project-destination .text p {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    position: absolute;
+    top: 0;
+    left: 20px;
+    margin-top: -8px;
+    padding: 4px 10px;
+    background: #f15d30;
+}
+
+.project-destination .text p:before {
+    width: 0;
+    right: -8px;
+    height: 0;
+    border-style: solid;
+    border-width: 8px 0 0 8px;
+    border-color: transparent transparent transparent #c7390d;
+}
+
+.project-destination .text p:after {
+    left: -8px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 0 8px 8px;
+    border-color: transparent transparent #c7390d transparent;
+}
+
+.project-destination .text p:after, .project-destination .text p:before {
+    position: absolute;
+    top: 0;
+    content: '';
+}
+
+.foot {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link{
+
+  padding-left: 15px;
+  padding-right: 15px;
+
+}
+
